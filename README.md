@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Deepu Mehra 👋
 
-<!--
-**Deepumehra099/Deepumehra099** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full-Stack Developer · Web & Mobile
 
-Here are some ideas to get you started:
+I build useful digital products across mobile and web, combining thoughtful user experiences with dependable APIs and data-driven features.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+
+**Frontend:** React, React Native, TypeScript, Expo  
+**Backend:** Python, FastAPI, Node.js  
+**Database:** MongoDB
+
+## Selected projects
+
+- **[DCredit](https://github.com/Deepumehra099/dcredit):** Expo app and FastAPI backend for credit management, KYC, repayments, and account support.
+- **[Serein](https://github.com/Deepumehra099/youtube-serein):** React Native video-streaming app with a mobile feed, search, Shorts, and subscriptions.
+- **[NoteSphere Backend](https://github.com/Deepumehra099/notesphere-backend):** API for notes, tasks, gigs, chat, marketplace, and wallet features.
+- **[Portfolio](https://deepu-mehra-portfolio.netlify.app):** Selected projects, skills, and experience.
+
+## Connect
+
+[Portfolio](https://deepu-mehra-portfolio.netlify.app) · [LinkedIn](https://www.linkedin.com/in/deepu-mehra-59b612380/)
