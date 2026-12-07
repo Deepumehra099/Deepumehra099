@@ -1,5 +1,4 @@
-<h1 align="center">Hi, I'm Deepu Mehra 👋</h1>
-
+<h1 align="center">Deepu Mehra 👋</h1>
 <p align="center"><strong>Full-Stack Developer · Web &amp; Mobile</strong></p>
 <p align="center">I build thoughtful mobile and web experiences, backed by reliable APIs.</p>
 
@@ -10,15 +9,7 @@
 
 ---
 
-### 👋 About me
-
-- 📱 **Mobile:** React Native and Expo
-- 🌐 **Web:** React and TypeScript
-- ⚙️ **Backend:** Python, FastAPI, and Node.js
-- 🗄️ **Data:** MongoDB
-
-### 🧰 Tech I use
-
+<h2 align="center">Tech stack</h2>
 <p align="center">
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
   <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native">
@@ -29,10 +20,32 @@
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
 </p>
 
-### 🚀 Featured projects
+<h2 align="center">Featured projects</h2>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💳 DCredit</h3>
+      <p>Credit-management app with KYC, repayments, and account support.</p>
+      <a href="https://github.com/Deepumehra099/dcredit">View repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎬 Serein</h3>
+      <p>Mobile video experience with a feed, search, Shorts, and subscriptions.</p>
+      <a href="https://github.com/Deepumehra099/youtube-serein">View repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📝 NoteSphere Backend</h3>
+      <p>API for notes, tasks, chat, marketplace, and wallet features.</p>
+      <a href="https://github.com/Deepumehra099/notesphere-backend">View repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 Portfolio</h3>
+      <p>My portfolio with selected projects, skills, and experience.</p>
+      <a href="https://deepu-mehra-portfolio.netlify.app">Visit portfolio →</a>
+    </td>
+  </tr>
+</table>
 
-- **[DCredit](https://github.com/Deepumehra099/dcredit)** — Credit-management app with KYC, repayments, and account support.
-- **[Serein](https://github.com/Deepumehra099/youtube-serein)** — Mobile video experience with a feed, search, Shorts, and subscriptions.
-- **[NoteSphere Backend](https://github.com/Deepumehra099/notesphere-backend)** — API for notes, tasks, chat, marketplace, and wallet features.
-
-<p align="center"><em>Building useful products, one thoughtful detail at a time.</em></p>
+<p align="center"><em>Thanks for stopping by ✨</em></p>
